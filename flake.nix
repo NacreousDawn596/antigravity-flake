@@ -58,8 +58,10 @@
 
             mkdir -p $out/bin
             makeWrapper $out/opt/antigravity/antigravity \
-              $out/bin/antigravity \
-              --chdir $out/opt/antigravity
+            $out/bin/antigravity \
+            --chdir $out/opt/antigravity \
+
+
 
             mkdir -p $out/share/applications
             cat > $out/share/applications/antigravity.desktop <<EOF
