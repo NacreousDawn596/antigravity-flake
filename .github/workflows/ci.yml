@@ -1,4 +1,3 @@
-
 name: nix-build
 
 on:
@@ -14,8 +13,13 @@ jobs:
 
       - uses: cachix/install-nix-action@v27
 
+      - name: Enable unfree
+        run: |
+          mkdir -p ~/.config/nixpkgs
+          echo '{ allowUnfree = true; }' > ~/.config/nixpkgs/config.nix
+
       - name: Flake check
-        run: nix flake check
+        run: nix flake check --impure
 
       - name: Build package
-        run: nix build .#antigravity
+        run: nix build .#antigravity --impure
