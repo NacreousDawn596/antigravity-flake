@@ -10,9 +10,9 @@
       nixpkgs.lib.genAttrs systems
         (system: f (import nixpkgs { inherit system; }));
 
-    version = "1.16.5";
-    url = "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/1.16.5-6703236727046144/linux-x64/Antigravity.tar.gz";
-    sha256 = "1953c62452d32a72e595f7fa832c7a7ed9072d22c9cf99df3a22c249a97f5e97";
+    version = "1.20.5";
+    url = "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/1.20.5-5474622945755136/linux-x64/Antigravity.tar.gz";
+    sha256 = "5b87664f454da487b8dee87aaf5e3361d9ba79b947770b798bd0fa874a9827e5";
 
   in {
 
